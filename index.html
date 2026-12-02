@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#21a67a">
+  <title>sportss | صحتي ونشاطي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">S</div>
+      <span>sportss</span>
+    </div>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <button class="nav-item active" data-view="dashboard"><span class="nav-icon">⌂</span><span>الرئيسية</span></button>
+      <button class="nav-item" data-view="nutrition"><span class="nav-icon">🥗</span><span>التغذية والسعرات</span></button>
+      <button class="nav-item" data-view="exercise"><span class="nav-icon">🏃</span><span>الرياضة</span></button>
+      <button class="nav-item" data-view="water"><span class="nav-icon">💧</span><span>شرب الماء</span></button>
+      <button class="nav-item" data-view="history"><span class="nav-icon">▦</span><span>السجل اليومي</span></button>
+      <button class="nav-item" data-view="profile"><span class="nav-icon">◉</span><span>الملف الشخصي</span></button>
+    </nav>
+  </aside>
+
+  <main class="app-main">
+    <header class="topbar">
+      <button class="menu-button" id="menuButton" aria-label="فتح القائمة">☰</button>
+      <div class="topbar-actions">
+        <button class="icon-button" id="todayButton" title="اليوم">📅</button>
+        <div class="avatar" id="headerAvatar">م</div>
+      </div>
+    </header>
+
+    <div class="content">
+      <section class="view active" id="dashboard"></section>
+      <section class="view" id="nutrition"></section>
+      <section class="view" id="exercise"></section>
+      <section class="view" id="water"></section>
+      <section class="view" id="history"></section>
+      <section class="view" id="profile"></section>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="overlay" id="overlay"></div>
+  <script src="script.js"></script>
+</body>
+</html>
